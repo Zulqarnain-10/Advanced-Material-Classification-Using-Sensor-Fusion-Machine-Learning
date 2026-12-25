@@ -2,7 +2,7 @@
 
 This directory contains the files related to training the Convolutional Neural Network (CNN) model for the project "Advanced Material Classification Using Sensor Fusion & Machine Learning".
 
-## Files
+## Files 
 
 - **CNNModelTraining.ipynb**: Jupyter Notebook for training the CNN model.
 - **cnnmodeltraining.py**: Python script for training the CNN model.
